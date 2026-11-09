@@ -131,7 +131,7 @@
   },
   "hygiene": {
     "metrics": [
-      {"key": "totalIndexedDocuments", "label": "Total indexed documents"},
+      {"key": "totalIndexedDocuments", "label": "Total documents"},
       {"key": "authoritativeDocuments", "label": "Authoritative documents"},
       {"key": "aiReadyDocuments", "label": "AI-ready documents"},
       {"key": "draftDocuments", "label": "Draft documents"},
